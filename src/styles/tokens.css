@@ -1,0 +1,72 @@
+/* 设计令牌。主题只切变量，组件代码不写死颜色。 */
+:root {
+  color-scheme: light;
+
+  --color-bg: #f5f1e8;
+  --color-surface: #fffdf7;
+  --color-surface-2: #efe9dc;
+  --color-text: #2b2620;
+  --color-muted: #756c5e;
+  --color-accent: #b8402f;
+  --color-accent-soft: #f3ddd5;
+  --color-success: #3f7a5a;
+  --color-success-soft: #dce9df;
+  --color-warn: #a86a1f;
+  --color-border: rgba(43, 38, 32, 0.14);
+  --color-border-strong: rgba(43, 38, 32, 0.28);
+  --color-shadow: rgba(74, 58, 38, 0.16);
+  --color-glow-a: rgba(184, 64, 47, 0.12);
+  --color-glow-b: rgba(63, 122, 90, 0.11);
+
+  --font-display: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  --font-body: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: clamp(2.5rem, 5vw, 4.25rem);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-1: 0 2px 8px var(--color-shadow);
+  --shadow-2: 0 8px 28px var(--color-shadow);
+  --shadow-3: 0 24px 64px var(--color-shadow);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 640ms;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #171613;
+  --color-surface: #211f1b;
+  --color-surface-2: #2a2722;
+  --color-text: #ede7db;
+  --color-muted: #a49a89;
+  --color-accent: #f07a4b;
+  --color-accent-soft: #3b2620;
+  --color-success: #79b894;
+  --color-success-soft: #223a2d;
+  --color-warn: #d5a24c;
+  --color-border: rgba(237, 231, 219, 0.14);
+  --color-border-strong: rgba(237, 231, 219, 0.3);
+  --color-shadow: rgba(0, 0, 0, 0.42);
+  --color-glow-a: rgba(240, 122, 75, 0.15);
+  --color-glow-b: rgba(121, 184, 148, 0.12);
+}

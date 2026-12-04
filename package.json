@@ -1,0 +1,29 @@
+{
+  "name": "shiguang-campus-lost-found",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "拾光 · 校园失物招领智能体（离线可运行的对话式 Web 应用）",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node server/index.mjs",
+    "eval": "tsx eval/eval.ts"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

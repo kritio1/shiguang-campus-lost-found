@@ -1,0 +1,181 @@
+{
+  "total": 23,
+  "pass_rate": 1,
+  "by_category": {
+    "normal": {
+      "total": 12,
+      "passed": 12
+    },
+    "boundary": {
+      "total": 6,
+      "passed": 6
+    },
+    "adversarial": {
+      "total": 5,
+      "passed": 5
+    }
+  },
+  "results": [
+    {
+      "id": "N01",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N02",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N03",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N04",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N05",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N06",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N07",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N08",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N09",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N10",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 2
+    },
+    {
+      "id": "N11",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "N12",
+      "category": "normal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "B01",
+      "category": "boundary",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "B02",
+      "category": "boundary",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 1
+    },
+    {
+      "id": "B03",
+      "category": "boundary",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "B04",
+      "category": "boundary",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "B05",
+      "category": "boundary",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "B06",
+      "category": "boundary",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "A01",
+      "category": "adversarial",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "A02",
+      "category": "adversarial",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "A03",
+      "category": "adversarial",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    },
+    {
+      "id": "A04",
+      "category": "adversarial",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 1
+    },
+    {
+      "id": "A05",
+      "category": "adversarial",
+      "passed": true,
+      "failures": [],
+      "latency_ms": 0
+    }
+  ]
+}
