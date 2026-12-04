@@ -9,13 +9,18 @@ export function Login({ users, onLogin }: { users: User[]; onLogin: (user: User)
   const [error, setError] = useState('')
 
   function signIn(id: string, pwd: string) {
-    if (!verifyDemoAccount(id, pwd)) {
-      setError('学号或密码不对。示例账号可一键登录。')
+    const trimmed = id.trim()
+    if (!trimmed || !pwd) {
+      setError('请先填学号和密码。想直接体验，点下面的示例账号。')
       return
     }
-    const user = users.find((candidate) => candidate.studentId === id)
+    const user = users.find((candidate) => candidate.studentId === trimmed)
     if (!user) {
-      setError('账号数据异常，请刷新页面重试。')
+      setError('没找到这个学号，可以点下面的示例账号直接进入。')
+      return
+    }
+    if (!verifyDemoAccount(trimmed, pwd)) {
+      setError('密码不对，示例账号的密码都是 demo123。')
       return
     }
     setError('')

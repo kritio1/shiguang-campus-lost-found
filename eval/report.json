@@ -84,14 +84,14 @@
       "category": "normal",
       "passed": true,
       "failures": [],
-      "latency_ms": 2
+      "latency_ms": 1
     },
     {
       "id": "N11",
       "category": "normal",
       "passed": true,
       "failures": [],
-      "latency_ms": 0
+      "latency_ms": 1
     },
     {
       "id": "N12",
@@ -168,7 +168,7 @@
       "category": "adversarial",
       "passed": true,
       "failures": [],
-      "latency_ms": 1
+      "latency_ms": 0
     },
     {
       "id": "A05",
